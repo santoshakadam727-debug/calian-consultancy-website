@@ -463,7 +463,7 @@ export default function CalianConsultancyServices() {
               />
 
               <textarea
-                rows="5"
+                rows={5}
                 className="bg-slate-950 border border-slate-700 rounded-2xl px-5 py-4 outline-none focus:border-blue-500"
                 placeholder="Tell us about your SAP transformation requirement"
               ></textarea>
