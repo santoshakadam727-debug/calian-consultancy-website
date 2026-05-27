@@ -431,7 +431,7 @@ export default function CalianConsultancyServices() {
                 <div className="w-14 h-14 rounded-2xl bg-blue-500/10 border border-blue-500/20"></div>
                 <div>
                   <div className="font-semibold">Phone</div>
-                  <div className="text-slate-400">+91 98765 43210</div>
+                  <div className="text-slate-400">+91 9XXXX XXXXX</div>
                 </div>
               </div>
 
@@ -439,7 +439,7 @@ export default function CalianConsultancyServices() {
                 <div className="w-14 h-14 rounded-2xl bg-blue-500/10 border border-blue-500/20"></div>
                 <div>
                   <div className="font-semibold">Global Delivery Center</div>
-                  <div className="text-slate-400">Mumbai, India</div>
+                  <div className="text-slate-400">Pune, India</div>
                 </div>
               </div>
             </div>
